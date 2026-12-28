@@ -1,0 +1,12 @@
+[project]
+name = "fisa-mesaj"
+version = "0.1.0"
+description = "WhatsApp quote in the firm's own name, from the offer numbers."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+fisa-mesaj = "fisa_mesaj.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
