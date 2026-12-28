@@ -13,6 +13,16 @@ Textul e în română, gata de lipit în WhatsApp: salut, factură, preț sau re
 Nu ține clienți, nu trimite nimic și nu înlocuiește un CRM.
 Rulează local, fără cont și fără server, doar cu biblioteca standard din Python.
 
+## Cum îl arăți
+
+```bash
+PYTHONPATH=src python3 -m fisa_mesaj examples/sample.json
+```
+
+Îi dai pe Popescu, factura 450, kitul monofazat 5,5 kW, 30000 lei și 2100 lei în primul an.
+Îți răspunde mesajul: factură de aproximativ 450 lei, preț de lucru 30000 lei, estimare 2100 lei, Alex de la Firma ta, 07xx xxx xxx.
+Firma schimbă numele firmei, omul și telefonul în `config/default.json`.
+
 ## Problem
 
 The quote numbers often exist and the message does not. Someone retypes it from memory, the firm name drifts, and a price that was never written down still gets sent. This writes one Romanian text from the job JSON and from the firm block in config. The same file, the same phone, the same refusal when the price is missing.
@@ -119,6 +129,8 @@ The same bill with no `net_lei` does not exit 2. The price line becomes the refu
 ```
 
 ## Deploy
+
+Deploying for a paying client needs a commercial license; evaluation and private edits are free. See LICENSE.
 
 No third-party dependencies. The install is this project.
 
